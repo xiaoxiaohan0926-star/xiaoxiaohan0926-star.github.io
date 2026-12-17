@@ -256,3 +256,57 @@ code {
   .pub-item { grid-template-columns: 1fr; gap: 13px; }
   .pub-thumb { width: 160px; }
 }
+
+/* Layout fix: entries without thumbnails should use the full content width. */
+.pub-item.no-thumb {
+  display: block !important;
+  grid-template-columns: none !important;
+  width: 100%;
+}
+.pub-item.no-thumb > .pub-body {
+  display: block;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+}
+
+
+/* Chinese patent entries: text-only, full-width layout. */
+.patent-list .patent-item {
+  display: block !important;
+  width: 100%;
+}
+.patent-item .pub-body {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+}
+.patent-item .pub-body h3,
+.patent-item .pub-body p {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+}
+.patent-item .authors {
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+
+/* Services: memberships and professional service. */
+.service-group {
+  margin-top: 20px;
+  max-width: 900px;
+}
+.service-group h3 {
+  margin: 0 0 8px;
+  font-size: 1.02rem;
+  line-height: 1.4;
+  font-weight: 600;
+}
+.service-list {
+  margin: 0;
+  padding-left: 21px;
+}
+.service-list li {
+  margin: 0 0 7px;
+  line-height: 1.65;
+}
