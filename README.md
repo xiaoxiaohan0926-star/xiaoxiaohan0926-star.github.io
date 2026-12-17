@@ -1,11 +1,16 @@
 # Xiaohan Hao Academic Homepage
 
-Static personal academic homepage styled after the layout of Tianrui Song's al-folio-based website.
+Static academic homepage for Xiaohan Hao.
 
 ## Files
-- `index.html`: homepage / about / news / selected publications
-- `publications.html`: publications grouped by year
-- `assets/css/main.css`: site style
+- `index.html`: homepage, biography, news, selected publications, and selected patents
+- `publications.html`: representative publications and selected patents
+- `assets/css/main.css`: site styles
+- `assets/img/`: profile photo and publication thumbnails
 
 ## Deploy to GitHub Pages
-Upload all files and folders to the root of your `<username>.github.io` repository.
+Upload the contents of this folder to the root of your `<username>.github.io` repository.
+
+## Notes
+- Publication metadata and links are based on the information supplied for this update.
+- Patent titles are concise descriptive English titles because official patent titles and application numbers were not supplied. Replace them with the official titles before public release if needed.

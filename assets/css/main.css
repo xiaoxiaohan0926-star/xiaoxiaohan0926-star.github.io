@@ -155,6 +155,7 @@ code {
   border-bottom: 1px solid var(--line);
 }
 .pub-item:last-child { border-bottom: 0; }
+.pub-item.no-thumb { grid-template-columns: minmax(0, 1fr); }
 
 .pub-thumb {
   width: 180px;
